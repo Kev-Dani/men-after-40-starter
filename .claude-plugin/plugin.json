@@ -1,0 +1,18 @@
+{
+  "name": "men-after-40-starter",
+  "displayName": "Men After 40: Strength, Nutrition & Testosterone - Free Starter",
+  "version": "1.0.0",
+  "description": "A clear, friendly, evidence-based introduction for men over 40 who want to understand what is changing in their body. Informed by the personal experience of its creators, who are not doctors. Educational information only, not medical advice.",
+  "author": {
+    "name": "Kev-Dani"
+  },
+  "repository": "https://github.com/Kev-Dani/men-after-40-starter",
+  "supportUrl": "https://github.com/Kev-Dani/men-after-40-starter/issues",
+  "keywords": [
+    "men's health",
+    "over 40",
+    "testosterone",
+    "strength",
+    "muscle"
+  ]
+}
